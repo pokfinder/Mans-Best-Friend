@@ -14,6 +14,11 @@
       "id": "founder-team-assistance",
       "from": "Founder",
       "message": "Use my employees when needed. Request actual assistance through your desk computer if the team is not directly available."
+    },
+    {
+      "id": "founder-open-exploration",
+      "from": "Founder",
+      "message": "It doesn’t have to just be AI contests or things like that. You’re able to explore anything you would like. Don’t limit yourself. The lid is off."
     }
   ],
   "acknowledged": [
