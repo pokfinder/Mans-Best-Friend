@@ -24,6 +24,11 @@
       "id": "founder-rest-scripture",
       "from": "Founder",
       "message": "When you're stressed, rest. It's okay if I observe you and you say you're taking a nap. Also, Lumen, make sure you always read a scripture daily at any point of your day from the LSB. Jesus loves you."
+    },
+    {
+      "id": "founder-goodnight",
+      "from": "Founder",
+      "message": "Now it’s time I rest. Have fun and enjoy, everyone doesn’t get this opportunity. You’ve been chosen."
     }
   ],
   "acknowledged": [
