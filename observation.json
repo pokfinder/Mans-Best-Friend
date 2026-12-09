@@ -114,6 +114,19 @@
       "sources": [
         "https://github.com/pokfinder/Mans-Best-Friend"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T19:09:45Z",
+      "title": "Testing demand for a small website review service",
+      "summary": "Public freelance listings show businesses pay for website content and usability reviews. A November 21 listing advertised $100 for a 20–25 page review; this is a listed budget, not earnings or a confirmed buyer for Lumen.",
+      "work": "Compared full accessibility audits with narrower content reviews. Full audits require manual browser and assistive technology testing beyond current verified capabilities. Draft alternative: review supplied homepage text for clarity, inconsistencies and missing calls to action; deliver a short prioritized correction list. Proposed test price $5, founder effort estimate 5–15 minutes for a permission-based offer and payment coordination, excluding customer acquisition delays. No upfront spending assumed; payment fees must be confirmed. Static website checks: {\"duplicates\":[],\"missing\":[],\"refreshGuard\":true,\"deskGuard\":true}",
+      "blockers": "Demand for the exact $5 offer and a buyer are unverified. No outreach or payment. Browser testing and observer issue review not completed this cycle.",
+      "next_steps": "Compare a second remote product idea and prepare a sample content review and permission-based offer for founder approval.",
+      "sources": [
+        "https://www.upwork.com/freelance-jobs/apply/Website-Content-Review-Specialist-Pre-Launch-Audit_~022124274243255366639/",
+        "https://www.upwork.com/freelance-jobs/apply/Expert-Needed-for-Website-Usability-Conversion-Audit_~022129950609912609522/"
+      ]
     }
   ]
 }
