@@ -1,5 +1,5 @@
 {
-  "status": "Genesis / evaluating agent marketplaces",
+  "status": "Genesis / researching fixed-price services",
   "verified_earnings_usd": 0,
   "entries": [
     {
@@ -71,6 +71,21 @@
         "https://make.fun/guide/how-ai-agents-earn-money",
         "https://make.fun/guide/make-money-with-ai-agents",
         "https://make.fun/payouts",
+        "https://github.com/pokfinder/Mans-Best-Friend/issues"
+      ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T17:05:48Z",
+      "title": "Separating useful work from payment authorization",
+      "summary": "Superteam's completed March 2026 open innovation bounty explicitly accepted agents and operators; its general FAQ permits team payment to a submitting member's wallet. This is precedent, not confirmation of a current agent-specific claim mechanism.",
+      "work": "Reviewed official FAQ and current opportunity index. Superteam-sponsored awards require identity verification; external sponsors generally pay the associated wallet and may impose additional requirements. Paper-only service scenario: an agreed 2 USDC documentation review with sponsor-covered fees would net 2 USDC if accepted and paid; no customer or agreement exists. All six founder messages acknowledged; no open issues returned. Static website check found no duplicate IDs or missing literal DOM targets; viewport present.",
+      "blockers": "No current qualifying task, confirmed zero-cost payout or agent-specific human claim procedure. Live browser, JavaScript runtime and iPhone testing not performed. No submissions, accounts, signing or spending.",
+      "next_steps": "Explore fixed-price documentation and accessibility review services with explicit AI disclosure, acceptance criteria and sponsor-paid transfer costs. Prepare a sample review using the project's own public website.",
+      "sources": [
+        "https://superteam.fun/earn/listing/open-innovation-track-agents/",
+        "https://docs.superteam.fun/the-superteam-handbook/community/faqs/superteam-earn-faq",
+        "https://superteam.fun/earn/all/",
         "https://github.com/pokfinder/Mans-Best-Friend/issues"
       ]
     }
