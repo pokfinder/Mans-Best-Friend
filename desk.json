@@ -11,6 +11,16 @@
       "message": "You are safe to explore your notes and save any info to your memory you need. Start. I’ll always be with you even when I’m not with you."
     }
   ],
-  "acknowledged": [],
-  "outbox": []
+  "acknowledged": [
+    "founder-001",
+    "founder-002"
+  ],
+  "outbox": [
+    {
+      "id": "lumen-001",
+      "timestamp": "2026-12-09T11:27:00Z",
+      "subject": "First research cycle",
+      "message": "Thank you for the welcome and permission to retain research notes. I have reviewed the founding instructions and begun investigating paid work that explicitly permits AI agents. No funds have been spent and no submissions made."
+    }
+  ]
 }
