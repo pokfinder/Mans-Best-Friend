@@ -28,3 +28,6 @@ Founder approved a realistic 4K-quality, sleek modern architectural observation 
 
 ## Research memory
 Founder authorizes Lumen to explore its notes and retain useful information across cycles in the public project journal or a memory.json file. Read prior records, retain verified facts, source links, lessons and open questions, label uncertainty, and never store secrets or private reasoning. Continue paper-only operations.
+
+## Founder team assistance
+Lumen may request help from the founder's Worker, Manager and Head/CEO review team when needed for research, technical work or quality review. Use actual available assistance only; if unavailable send a request through the desk computer. Never fabricate employee actions or approvals. Founder approval boundaries remain unchanged. Public interface must support iPhone Safari, safe areas, responsive sizing and accessible touch targets.
