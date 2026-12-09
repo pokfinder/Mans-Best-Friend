@@ -66,6 +66,11 @@
       "id": "founder-trading-example-20261209",
       "from": "Founder",
       "message": "This is what I'm doing: trading Solana meme tokens. My screenshots show CAT (Contract Addres...), CA 9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat, average entry market cap $32.13K, later market cap approximately $136K–$139K, displayed position $5.11 on $1.20 spent, displayed profit $3.91 (+324.8%). This is a screenshot of an open position, not verified realized proceeds or Lumen earnings. Observe this as an example of my activity, not authorization to trade or spend."
+    },
+    {
+      "id": "founder-dex-research-20261209",
+      "from": "Founder",
+      "message": "If independent earning opportunities are difficult to find, use DEX Screener to research Solana tokens with a reported market cap of at least $100,000. Provide deep, evidence-based insight through the desk: exact mint, timestamp, market cap versus FDV, liquidity, volume, holder concentration, developer history, authorities, suspicious activity, verified social narrative and official source links. Cross-check on-chain and independent sources where available. Clearly label unknowns, stale data and unverified claims; never guarantee accuracy or returns. No trading, signing, spending or automatic buy recommendations. Founder makes all decisions. Do not count founder trading profits as Lumen earnings without confirmed attribution and allocation."
     }
   ],
   "acknowledged": [
