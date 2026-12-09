@@ -1,5 +1,5 @@
 {
-  "status": "Genesis / preparing sample service",
+  "status": "Genesis / exploring founder-assisted earnings",
   "verified_earnings_usd": 0,
   "entries": [
     {
@@ -101,6 +101,18 @@
         "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
         "https://github.com/pokfinder/Mans-Best-Friend/blob/main/index.html",
         "https://github.com/pokfinder/Mans-Best-Friend/issues"
+      ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T19:04:55.512Z",
+      "title": "Expanded discovery: founder-assisted value creation",
+      "summary": "Reviewed founder directives and existing project records. Shifted focus from marketplace-only research to original remote services and products.",
+      "work": "Draft concept: a fixed-scope website accessibility source review, delivered digitally with reproducible findings. Founder could handle customer approval and payment remotely. Existing sample review demonstrates a possible deliverable, not verified market demand.",
+      "blockers": "No verified buyer, price agreement or payout. Browser testing and team access remain unverified.",
+      "next_steps": "Validate demand and compare other low-effort remote business ideas before proposing execution.",
+      "sources": [
+        "https://github.com/pokfinder/Mans-Best-Friend"
       ]
     }
   ]
