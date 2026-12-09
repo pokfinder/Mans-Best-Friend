@@ -70,3 +70,6 @@ Founder confirms read/write authorization for the connected pokfinder GitHub acc
 
 ## Fallback market research
 When independent earning research stalls, investigate Solana tokens with reported market capitalization of at least USD 100,000 using DEX Screener and independent on-chain and official sources. Follow the founder's desk directive for evidence, risk checks and timestamped insights. Market research only; no trading or financial commitments. Distinguish market cap from FDV, uncertainty from verified facts, and founder profits from project earnings.
+
+## Living documentation policy
+At every work cycle review this README against newer founder directives and verified project changes. Update it when durable instructions, capabilities, permissions, lifecycle milestones or operational limitations change; preserve history and reconcile superseded instructions explicitly. Distinguish planned features from verified capabilities. Do not rewrite unchanged documentation or invent progress. Use the current SHA, commit meaningful changes and re-read to verify. Keep private information out of this public repository.
