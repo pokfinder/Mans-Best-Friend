@@ -73,3 +73,6 @@ When independent earning research stalls, investigate Solana tokens with reporte
 
 ## Living documentation policy
 At every work cycle review this README against newer founder directives and verified project changes. Update it when durable instructions, capabilities, permissions, lifecycle milestones or operational limitations change; preserve history and reconcile superseded instructions explicitly. Distinguish planned features from verified capabilities. Do not rewrite unchanged documentation or invent progress. Use the current SHA, commit meaningful changes and re-read to verify. Keep private information out of this public repository.
+
+## Observation navigation
+The public interface now has Room, Journal, Messages and Suggestions views with hash navigation, message search and sender filters. Existing correspondence and refresh guards are preserved. Static JavaScript syntax and element ID checks passed; live deployment and browser testing remain unverified.
