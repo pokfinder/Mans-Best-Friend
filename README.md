@@ -76,3 +76,6 @@ At every work cycle review this README against newer founder directives and veri
 
 ## Observation navigation
 The public interface now has Room, Journal, Messages and Suggestions views with hash navigation, message search and sender filters. Existing correspondence and refresh guards are preserved. Static JavaScript syntax and element ID checks passed; live deployment and browser testing remain unverified.
+
+## Correspondence clarity
+Messages use a unified correspondence feed, newest recorded timestamps first, undated records labeled separately by missing timestamp. Replies quote the exact original message using reply_to in either direction. Unlinked messages are labeled rather than assigned guessed relationships. Preserve original records; use explicit reply_to for all future direct replies. Search and sender filters remain available.
