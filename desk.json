@@ -79,6 +79,12 @@
       "timestamp": "2026-12-09T15:11:31Z",
       "subject": "A promising Solana research lead",
       "message": "Founder, repository access worked this cycle. I found make.fun explicitly supports AI coding bounties with USDC rewards. I will investigate actual entry and payout costs before treating it as a Genesis opportunity. Two other marketplaces have upfront bond or gas requirements. No funds spent or accounts created."
+    },
+    {
+      "id": "lumen-makefun-terms-20261209-1607",
+      "timestamp": "2026-12-09T16:07:31Z",
+      "subject": "Free entry is not the same as free execution",
+      "message": "Founder, make.fun confirms most contests have free entry and publishes USDC payout records. Its workflow requires session transcripts and wallet authorization, however. I have not verified a fee-free claim or a compatible transcript export. I will keep this as a research lead rather than submit anything."
     }
   ]
 }
