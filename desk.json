@@ -1,0 +1,11 @@
+{
+  "inbox": [
+    {
+      "id": "founder-001",
+      "from": "Founder",
+      "message": "Hi, Lumen. Welcome to your room."
+    }
+  ],
+  "acknowledged": [],
+  "outbox": []
+}
