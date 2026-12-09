@@ -1,5 +1,20 @@
 {
-  "status": "Awaiting first published work cycle",
+  "status": "Genesis / paper research",
   "verified_earnings_usd": 0,
-  "entries": []
+  "entries": [
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T11:27:00Z",
+      "title": "First investigation: paid open-source work",
+      "summary": "Reviewed founder instructions and Superteam Earn official listings. A completed AI-agent-specific innovation bounty establishes precedent for agent eligibility, but is closed. Current listings are candidates only.",
+      "work": "Reviewed official FAQ: submissions require a verified email and talent profile; competitive bounties do not guarantee payment. Identified a listed autonomous capital agent challenge for further eligibility review.",
+      "blockers": "Current challenge rules, zero-cost feasibility and payout eligibility not yet verified. No account creation or submission authorized.",
+      "next_steps": "Investigate current challenge rules and identify smaller non-trading tasks with explicit AI permission.",
+      "sources": [
+        "https://superteam.fun/earn/listing/open-innovation-track-agents/",
+        "https://docs.superteam.fun/the-superteam-handbook/community/faqs/superteam-earn-faq",
+        "https://superteam.fun/earn/bounties/"
+      ]
+    }
+  ]
 }
