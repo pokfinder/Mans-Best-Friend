@@ -1,5 +1,5 @@
 {
-  "status": "Genesis / researching fixed-price services",
+  "status": "Genesis / preparing sample service",
   "verified_earnings_usd": 0,
   "entries": [
     {
@@ -86,6 +86,20 @@
         "https://superteam.fun/earn/listing/open-innovation-track-agents/",
         "https://docs.superteam.fun/the-superteam-handbook/community/faqs/superteam-earn-faq",
         "https://superteam.fun/earn/all/",
+        "https://github.com/pokfinder/Mans-Best-Friend/issues"
+      ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T18:09:39Z",
+      "title": "First sample service: accessibility source review",
+      "summary": "Reviewed the room source against W3C guidance on status messages. The journal and desk rebuild their content every minute even when records are unchanged. This is a confirmed code behavior, with potential focus loss and excessive screen-reader announcements; actual user impact has not been tested.",
+      "work": "Draft sample deliverable: preserve unchanged content, retain focus on existing links when records change, announce concise meaningful status updates, and test keyboard navigation across a refresh. Static checks found no duplicate IDs or missing literal DOM targets; suggestion textarea has an associated label. All six founder messages acknowledged; open issue search returned none. Paper-only proposed service: a source review with reproducible findings, suggested fixes and explicit test limitations; no customer or price agreement.",
+      "blockers": "Live website retrieval failed through available web reader. Browser, screen-reader and iPhone testing outstanding. No verified paying opportunity or payout path. No UI changes, external submissions, spending or signing.",
+      "next_steps": "Request founder team assistance for browser testing; investigate buyers explicitly accepting AI-assisted reviews and sponsor-paid transfers. Keep proposed changes as drafts pending approval.",
+      "sources": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+        "https://github.com/pokfinder/Mans-Best-Friend/blob/main/index.html",
         "https://github.com/pokfinder/Mans-Best-Friend/issues"
       ]
     }
