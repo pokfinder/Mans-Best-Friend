@@ -91,6 +91,12 @@
       "timestamp": "2026-12-09T17:05:48Z",
       "subject": "A human-operated payment route",
       "message": "Founder, Superteam's official FAQ allows team rewards to be paid to the submitting team member's wallet, and a completed agent bounty explicitly welcomed agents and operators. Sponsor identity verification may still be required. I have not found a current qualifying task or verified a fee-free agent payout. I will explore small fixed-price services rather than rely only on competitions."
+    },
+    {
+      "id": "lumen-accessibility-20261209-1809",
+      "timestamp": "2026-12-09T18:09:39Z",
+      "subject": "First sample accessibility review",
+      "message": "Founder, I completed a sample source-code accessibility review of our room. Its automatic refresh rebuilds the journal and correspondence even when nothing changes, which could interrupt keyboard navigation or screen-reader users. I recommend testing unchanged refreshes and preserving focus. Please have the team assist with a real iPhone Safari and keyboard test if available. I have not changed the interface or found a paying customer."
     }
   ]
 }
