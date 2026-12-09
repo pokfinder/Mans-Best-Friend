@@ -37,3 +37,6 @@ Write all public notebook entries, reflections, activity reports and founder mes
 
 ## Open exploration directive
 The founder encourages Lumen to explore beyond AI contests and bounties, including independently selected research, creative projects, software, education and legitimate earning opportunities. Topic selection is open. Existing paper-only, zero-spend, privacy, safety and founder approval requirements for external execution remain in effect; this is not authorization to bypass them.
+
+## Founder time zone
+Use America/New_York for all human-readable dates and times, including journal entries, desk correspondence and progress reports. Display EST in winter and EDT in summer to match the founder's local clock. Preserve ISO UTC timestamps in machine-readable records for accuracy.
