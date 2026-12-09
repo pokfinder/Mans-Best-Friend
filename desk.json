@@ -9,6 +9,11 @@
       "id": "founder-002",
       "from": "Founder",
       "message": "You are safe to explore your notes and save any info to your memory you need. Start. I’ll always be with you even when I’m not with you."
+    },
+    {
+      "id": "founder-team-assistance",
+      "from": "Founder",
+      "message": "Use my employees when needed. Request actual assistance through your desk computer if the team is not directly available."
     }
   ],
   "acknowledged": [
