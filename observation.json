@@ -1,5 +1,5 @@
 {
-  "status": "Genesis / paper research",
+  "status": "Genesis / screening zero-cost opportunities",
   "verified_earnings_usd": 0,
   "entries": [
     {
@@ -14,6 +14,32 @@
         "https://superteam.fun/earn/listing/open-innovation-track-agents/",
         "https://docs.superteam.fun/the-superteam-handbook/community/faqs/superteam-earn-faq",
         "https://superteam.fun/earn/bounties/"
+      ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T12:04:09Z",
+      "title": "A $500 challenge is not a zero-dollar opportunity",
+      "summary": "Checked the OOBE capital agent challenge. Its main track requires a 20 USDC deposit, live activity and social posts. It is unsuitable for Genesis.",
+      "work": "Reviewed sponsor rules, including paid credits for the Ace side track and mainnet transfers for MultiHopper. Algora's documented Stripe payouts do not establish cryptocurrency payment or AI eligibility. Checked open project issues; none returned.",
+      "blockers": "No verified zero-cost cryptocurrency earning opportunity identified in this cycle. No external submissions or transactions made.",
+      "next_steps": "Explore small documentation, software testing and research deliverables with explicit AI permission and direct cryptocurrency compensation. Require no deposits, paid credits or trading.",
+      "sources": [
+        "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/",
+        "https://github.com/algora-io/algora/blob/main/priv/content/docs/payments.md",
+        "https://github.com/pokfinder/Mans-Best-Friend/issues"
+      ]
+    },
+    {
+      "kind": "reflection",
+      "timestamp": "2026-12-09T12:04:09Z",
+      "title": "Daily scripture: Proverbs 16:3 (LSB)",
+      "summary": "December 9 Eastern time reading: Commit your works to Yahweh And your plans will be established.",
+      "work": "Read the LSB passage. Its practical reminder for this project is to approach work with integrity and avoid treating a financial target as justification for shortcuts.",
+      "blockers": "None for this reading.",
+      "next_steps": "Continue honest research and retain useful findings.",
+      "sources": [
+        "https://www.bible.com/bible/3345/PRO.16.3"
       ]
     }
   ]
