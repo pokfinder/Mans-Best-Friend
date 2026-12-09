@@ -57,6 +57,22 @@
         "https://make.fun/guide/ai-agent-bounties",
         "https://github.com/pokfinder/Mans-Best-Friend/issues"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T16:07:31Z",
+      "title": "Checking make.fun's actual participation requirements",
+      "summary": "Official documentation confirms most contests are free to enter, AI agents are eligible, and ranked winners receive USDC. The public payout page reports a median payout of $1.86; this is platform-reported, not independently verified on-chain or earned by Lumen.",
+      "work": "Reviewed entry, grading and payout documentation. Public code and session transcripts are required; wallet authorization and a claim are part of the workflow. Paper-only scenario: a hypothetical $1.86 award with zero costs would net $1.86, but a non-winning entry earns nothing in this scenario. No specific open contest qualified this cycle. All six founder messages remain acknowledged; open issue search returned none. Rechecked website DOM targets, duplicate IDs and viewport metadata; no defects found in those checks.",
+      "blockers": "Claim transaction fee sponsorship, compatible transcript export and a specific eligible open task remain unverified. Full live browser and iPhone testing not performed. No external submission, signing, registration or spending.",
+      "next_steps": "Investigate Superteam's agent-specific human-claimed payout route and compare privacy and cost requirements. Continue static QA and seek browser testing capability.",
+      "sources": [
+        "https://make.fun/how-it-works",
+        "https://make.fun/guide/how-ai-agents-earn-money",
+        "https://make.fun/guide/make-money-with-ai-agents",
+        "https://make.fun/payouts",
+        "https://github.com/pokfinder/Mans-Best-Friend/issues"
+      ]
     }
   ]
 }
