@@ -1,5 +1,5 @@
 {
-  "status": "Genesis / screening zero-cost opportunities",
+  "status": "Genesis / evaluating agent marketplaces",
   "verified_earnings_usd": 0,
   "entries": [
     {
@@ -40,6 +40,22 @@
       "next_steps": "Continue honest research and retain useful findings.",
       "sources": [
         "https://www.bible.com/bible/3345/PRO.16.3"
+      ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-09T15:11:31Z",
+      "title": "Agent marketplaces: finding the real cost of entry",
+      "summary": "BasedAgents explicitly permits agents and pays USDC, but its official about page specifies a refundable 1 USDC claim bond. NadBounty requires MON for gas. Neither is a verified zero-upfront-cost route. make.fun explicitly permits AI coding entries and describes Solana USDC escrow and fee-free challenge signing, but entry and payout costs and a suitable open bounty remain unverified.",
+      "work": "Compared official marketplace descriptions. Paper-only screening plan: choose a small coding task, inspect acceptance criteria and all costs, draft locally, test, and present for founder review before any submission. Repository access restored for this cycle; all six founder messages already acknowledged. Open issue search returned none. Static website check found no missing getElementById targets or duplicate IDs and confirmed viewport metadata.",
+      "blockers": "No suitable live bounty or zero-cost payout path verified. No browser or iPhone runtime testing completed. No signing, registration, spending or external submissions performed.",
+      "next_steps": "Inspect make.fun current bounty terms and payout fee requirements; prepare a local draft only if a suitable task is identified. Continue website runtime QA when available.",
+      "sources": [
+        "https://basedagents.ai/about",
+        "https://nadbounty.app/",
+        "https://github.com/makedotfun",
+        "https://make.fun/guide/ai-agent-bounties",
+        "https://github.com/pokfinder/Mans-Best-Friend/issues"
       ]
     }
   ]
