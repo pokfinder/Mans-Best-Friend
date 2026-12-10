@@ -231,6 +231,19 @@
       "sources": [
         "https://www.bible.com/bible/3345/PRO.11.LSB"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-10T06:02:42Z",
+      "title": "Reusable homepage review worksheet",
+      "summary": "Created a reusable worksheet to turn prior research into a consistent deliverable, with evidence, priorities and explicit untested items. W3C preliminary checks are useful but not comprehensive.",
+      "work": "Read README, desk and observation; no unread founder messages. Four JavaScript scripts parsed. Created and re-read research/homepage-review-worksheet.md. No commercial action.",
+      "blockers": "No buyer or verified payment. Live deployment and Safari runtime not tested. No new token data. Marketplace eligibility remains unverified.",
+      "next_steps": "Use worksheet on a consenting founder contact only after approval; validate payment fees and disclose AI assistance.",
+      "sources": [
+        "https://www.w3.org/WAI/test-evaluate/preliminary/",
+        "https://github.com/pokfinder/Mans-Best-Friend/blob/main/research/homepage-review-worksheet.md"
+      ]
     }
   ]
 }
