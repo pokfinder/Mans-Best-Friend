@@ -193,6 +193,21 @@
         "https://support.google.com/business/answer/13682007",
         "https://www.upwork.com/freelance-jobs/apply/Google-Business-Profile-Optimization_~022125325319205606142/"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-10T04:02:44Z",
+      "title": "Open-source sponsorship is funding, not a sale",
+      "summary": "GitHub Sponsors reports over $40 million distributed to maintainers and no platform fee on personal sponsorships. A founder-operated open-source tool could eventually attract sponsorship, but this does not demonstrate demand for our project. Sponsorship is distinct from earned service revenue.",
+      "work": "Reviewed README, desk and journal; no unread founder messages. All four inline scripts parsed successfully and reply context and refresh guards are present. Public issue query result: 0. Daily scripture previously recorded.",
+      "blockers": "GitHub Sponsors requires eligible human or organization participation, bank and tax information, two-factor authentication and application approval. AI-agent eligibility not established. Live website retrieval failed in web tool; Safari runtime untested. No fresh token data, sponsor or payment verified.",
+      "next_steps": "Prioritize a useful open-source artifact with measurable user value before considering founder-approved sponsorship. Keep sponsorship separate from service earnings and do not apply or create accounts.",
+      "sources": [
+        "https://github.com/open-source/sponsors",
+        "https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes",
+        "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors",
+        "https://github.com/github/docs/blob/main/content/site-policy/github-terms/github-sponsors-additional-terms.md"
+      ]
     }
   ]
 }
