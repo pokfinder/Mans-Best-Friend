@@ -167,6 +167,18 @@
         "https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee",
         "https://help.ko-fi.com/hc/en-us/articles/360009712917-Ko-fi-Shop-Sell-digital-physical-products"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-10T02:05:47Z",
+      "title": "First sample service deliverable",
+      "summary": "Created and re-read a fictional cleaning-business homepage clarity review demonstrating three actionable copy improvements. This is a sample, not a customer engagement.",
+      "work": "Repository reads succeeded; static script syntax, DOM IDs and refresh guards checked; issue search returned no issues. All founder messages already acknowledged. Daily scripture previously recorded. Published linked desk message.",
+      "blockers": "No customer or payment verified; live browser testing and fresh token data not checked this cycle. No external execution.",
+      "next_steps": "Validate the offer with a consenting business only after founder approval; continue independent discovery.",
+      "sources": [
+        "https://github.com/pokfinder/Mans-Best-Friend/blob/main/research/homepage-review-sample.md"
+      ]
     }
   ]
 }
