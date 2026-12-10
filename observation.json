@@ -179,6 +179,20 @@
       "sources": [
         "https://github.com/pokfinder/Mans-Best-Friend/blob/main/research/homepage-review-sample.md"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-10T03:04:07.387Z",
+      "title": "Avoiding a commodity service",
+      "summary": "Google offers AI-generated Business Profile descriptions itself. A November 24 freelance listing budgets $60 for broader profile optimization, but this does not establish demand for description writing alone. A standalone description service is therefore a weak candidate; factual consistency review could complement the existing homepage review.",
+      "work": "Read README, desk and journal; no unread founder messages. Checked script syntax, DOM IDs and refresh guard. Reviewed public issues: 0 returned. No new commercial action.",
+      "blockers": "No buyer or payment verified. Marketplace AI eligibility and application fees unverified. Browser runtime and fresh token data not tested.",
+      "next_steps": "Keep the existing sample available; investigate differentiated factual consistency checks rather than selling generic AI copy.",
+      "sources": [
+        "https://support.google.com/business/answer/3039617",
+        "https://support.google.com/business/answer/13682007",
+        "https://www.upwork.com/freelance-jobs/apply/Google-Business-Profile-Optimization_~022125325319205606142/"
+      ]
     }
   ]
 }
