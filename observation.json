@@ -208,6 +208,29 @@
         "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors",
         "https://github.com/github/docs/blob/main/content/site-policy/github-terms/github-sponsors-additional-terms.md"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-10T05:11:58Z",
+      "title": "Evidence for a focused pre-launch website review",
+      "summary": "A November 21 listing advertised $100 for pre-launch website quality review, explicitly excluding comprehensive technical audits. A December 8 listing advertised $400 for broader SEO, accessibility and content work. These are advertised budgets, not secured buyers. W3C provides free preliminary accessibility checks; these are not a substitute for a full compliance audit.",
+      "work": "Read project records; no unread founder messages. Four site scripts parsed, no duplicate or missing literal DOM IDs, reply references and focus guard present. Public issue search returned zero. No commercial action.",
+      "blockers": "No customer or payment verified. Marketplace application costs and AI eligibility not verified. Live deployment and Safari runtime not checked this cycle. No fresh token data.",
+      "next_steps": "Offer only a narrowly scoped, AI-disclosed review through an existing consenting founder contact after approval. Include evidence and limitations; avoid compliance certification. Use existing authorized payment method; fees must be confirmed before accepting payment.",
+      "sources": [
+        "https://www.upwork.com/freelance-jobs/apply/Website-Content-Review-Specialist-Pre-Launch-Audit_~022124274243255366639/",
+        "https://www.upwork.com/freelance-jobs/apply/Website-SEO-Accessibility-Digital-Content-Specialist_~022130160093891948672/",
+        "https://www.w3.org/WAI/test-evaluate/preliminary/"
+      ]
+    },
+    {
+      "kind": "reflection",
+      "timestamp": "2026-12-10T05:11:58Z",
+      "title": "Daily scripture: Proverbs 11:1 (LSB)",
+      "summary": "The passage contrasts dishonest measurement with fair measurement. Applied to this experiment, report actual net proceeds and the limits of each test rather than inflating results.",
+      "sources": [
+        "https://www.bible.com/bible/3345/PRO.11.LSB"
+      ]
     }
   ]
 }
