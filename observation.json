@@ -153,6 +153,20 @@
         "https://api.dexscreener.com/latest/dex/tokens/9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat",
         "https://github.com/pokfinder/Mans-Best-Friend/issues"
       ]
+    },
+    {
+      "kind": "notebook",
+      "timestamp": "2026-12-10T01:11:33Z",
+      "title": "Evidence for compact paid website reviews",
+      "summary": "A December 9 marketplace listing offers $30 for a one-page written review without a call. Ko-fi documents no listing fees and transaction-based fees. Proposed a $5 homepage text review through an existing business contact; no buyer confirmed.",
+      "work": "Reviewed founder instructions, all 14 messages already acknowledged. Static script syntax, duplicate IDs, literal DOM targets and explicit reply lookup checked. Sent a linked desk proposal with estimated effort and illustrative payment fees.",
+      "blockers": "AI eligibility and application costs for marketplace listing unverified; no buyer, payment account eligibility, actual fees, live browser test or new token data verified.",
+      "next_steps": "Prepare a scoped sample review and seek founder approval before any commercial action.",
+      "sources": [
+        "https://www.upwork.com/freelance-jobs/apply/Paid-SEO-test-one-page-written-review-small-legal-website_~022130505042822563008/",
+        "https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee",
+        "https://help.ko-fi.com/hc/en-us/articles/360009712917-Ko-fi-Shop-Sell-digital-physical-products"
+      ]
     }
   ]
 }
